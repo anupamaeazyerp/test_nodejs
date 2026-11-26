@@ -213,7 +213,7 @@ myPromise.then((result) => {
 
 
   
-
+/*
 function cookPizza() {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
@@ -231,7 +231,7 @@ cookPizza()
   });
 
 
-
+*/
   // fetch("https://jsonplaceholder.typicode.com/users/565651")
   // .then((response) => {
   //   if (!response.ok) {
@@ -243,7 +243,8 @@ cookPizza()
   // .catch((error) => console.log("Something went wrong:", error));
 
   //async 
-  function getUser() {
+  
+  /*  function getUser() {
   // const response = await fetch("https://jsonplaceholder.typicode.com/users/1");
   // const data = await response.json();
   fetch("https://jsonplaceholder.typicode.com/users/565651")
@@ -415,3 +416,60 @@ function checkFrequency(arr) {
 }
 
 checkFrequency([1, 2,4,2,1,7,3,2,9, 3, 2, 1, 3, 4, 5, 4, 5]);
+
+*/
+
+
+
+let name = 'Node.js';
+const version = 20;
+
+// Function declaration
+function greet(user) {
+  return `Hello, ${user}!`; // Template literal (ES6)
+}
+
+// Arrow function (ES6+)
+const add = (a, b) => a + b;
+
+console.log(greet('Developer')); // Hello, Developer!
+console.log(add(5, 3));
+
+
+import http from "http";
+http.createServer(function (req, res) {
+  res.writeHead(200, {'Content-Type': 'text/plain'});
+  res.end('Hello World!');
+}).listen(3000, () => {
+  console.log("Server running at http://localhost:3000");
+})
+
+
+const app = express();
+app.get('/', (req, res) => res.send('Hello World! from Express'));
+app.listen(5000);
+
+
+
+const colors = ["red", "yellow", "blue"];
+colors[5] = "purple";
+colors.forEach((item, index) => {
+  console.log(`${index}: ${item}`);
+});
+// Output:
+// 0: red
+// 1: yellow
+// 2: blue
+// 5: purple
+
+colors.reverse(); // ['purple', empty × 2, 'blue', 'yellow', 'red']
+
+const array = ["a", "b", "c", "d", "e"];
+
+// Copy to index 0 the element at index 3
+console.log(array.copyWithin(0, 3, 4));
+// Expected output: Array ["d", "b", "c", "d", "e"]
+
+// Copy to index 1 all elements from index 3 to the end
+console.log(array.copyWithin(1, 3));
+// Expected output: Array ["d", "d", "e", "d", "e"]

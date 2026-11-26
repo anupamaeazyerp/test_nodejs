@@ -1,0 +1,18 @@
+SELECT * FROM tbl_feepaymentmap
+
+SELECT * FROM tbl_feepayment
+
+
+
+
+changes file for hide zoom id and password and hide meeting link from the given file   on 23-11-2026
+
+
+recibo.ai , checked why contact form is giving error while submit contact us form  and give the solution
+
+
+  zoom_sdklatest/CDN/js/index.js
+  zoom_sdklatest/Components/public/tools/nav.js
+  zoom_sdklatest/Local/js/index.js
+  application/modules/student/views/zoom_index.php
+application\modules\teacher\views\zoom_index.php

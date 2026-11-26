@@ -1,0 +1,485 @@
+Endpoint:    https://bmke2uwbidcb.compat.objectstorage.ap-mumbai-1.oraclecloud.com
+Bucket Name: Cyboardschool-bucket
+Namespace:  bmke2uwbidcb
+Access Key: 722218ce5d759e2be8d4cf2e45ae17aa63dcecae
+Secret key: BMK/Brc9ciMfovjofAsHrC//MUmjJzIs3C/3X0HEvdE=
+Region:     ap-mumbai-1
+
+
+
+username
+FASCY2599
+password
+Cyboard@123
+devicetype
+Android
+logintype
+Student
+
+
+
+Fees 
+
+manage fees 
+
+1.  fee generate class wise
+
+
+2.  Fees concession
+
+
+3 .
+Pay Student offline  Fees  --- search with id
+
+
+
+
+
+APP Server
+
+  - IP: 10.0.1.181
+  - Username: ubuntu
+  - Access Key: Please find in the attachment.
+
+DB Server
+
+  - Master IP: 10.0.1.119
+  - Slave IP: 10.0.1.117
+  - Master Username: cyb-admin
+  - Master Password: 4fQ/O8be(8
+
+
+
+Database master Host: 20.0.1.239
+Database replica Host:  20.0.1.82
+Port: 3306
+Database Name: schoolerp_db
+Username: cyb-uat
+Password: E0"dQj1dr7
+
+
+825392
+
+
+10.0.1.181 -- ubuntu--
+
+TISCY2582
+
+PRScy3615
+
+
+J4YXy1upR0WBimvtsnGgmQ==
+
+J4YXy1upR0WBimvtsnGgmQ==
+
+
+ RATCY316 -- Cyboard@123   (teacher -testing -8 )  
+ 
+ PATCY314 -  Cyboard@123 
+
+DITCY346  - Eleos07#   (Teacher - class -5-a   uat)
+
+ SWTCY309 ---   <!-- <td>Cyboard@12345</td> --> (Teacher iv -a)
+
+  ANTCY315 -- Cyboard@123   (teacher -testing -8 )  
+  NETCY339 ---- Cyboard@123  (teacher iv-a)
+
+coordinator--  [RUCCY142]  -iV-A French   --- Cyboard@123
+
+	   -- 	Nilesh Manwatkar [NICCY139]	CBSE	Class IV-A	Mandarin Beginner  --- Cyboard@123
+
+	 --- 	Salloni Shah [SACCY132]	CBSE	Class IV-A	Spanish Beginner   ----   Edtech@1234
+
+         --- Arman Singh [MICCY117]	CBSE	Class IV-A	Coding   ---- Cyboard@123
+
+ARSCY1609   - Cyboard@123
+
+
+ PASCY3553    - Cyboard@123   (student testing -8 )    
+ 
+ TESCY4525  -- Anu@123456 (LIVE)--p  (parent -- TEPCY4272-- Anu@123  -LIVE)  (Testing -8)  
+
+ DESCY1666  --- 6@6zvib5xRP9Hd     (Student - Testing -8 UAT)
+
+
+YOSCY3600  ----- Cyboard@123   (sttudent UAT --xii-h)
+ROPCY3404  ----- Cyboard@1234    ( Parent)
+
+ ARSCY1853   ---Cyboard@123
+
+DHSCY2080 -   Cyboard@123   (  uat -  5 A)
+HASCY3832 --  Cyboard@1718  (live vi-a)
+MOSCY4554  --  Cyboard@123   (vii-D)  (admission - 7 sept2026)
+
+ ---  DESCY1666  --(XYPCY1576)---       RUSCY3678   ----   FASCY2599   -- LASCY761     --  HASCY3832
+
+ Cyboard@123  - Cyboard@123   --- Anu@123456    (Testing -8) ---  6@6zvib5xRP9Hd --(Cyboard@123)           ---- Cyboard@123 ----  Cyboard@123 -- Cyboard@123  --  Cyboard@123
+
+ LASCY761    - Cyboard@123
+
+
+
+viii-B   SASCY3710    --- Vrindavan@321
+
+[5/9/2026 9:19] A PAKHI personal: RATCY316      ---     AZSCY2313   (Testing -8)---- SUTCY331   ---- IQTCY263  -----        ANTCY304       ----SUTCY291
+[5/9/2026 9:19] A PAKHI personal: Cyboard@123   ----    Cyboard@123  </td>      ----- Cyboard@123   ----  Edtech@1234   ---  Anwe@123
+
+SUTCY340                                 -------   AVTCY274
+Cyboard@123  
+
+
+ADSCY762
+
+RUCCY142   ---  Cyboard@123   , Edtech@123
+
+NICCY139   ---
+                    ------- 
+
+
+[5/9/2026 9:20] A PAKHI personal: XYPCY1576      
+[5/9/2026 9:20] A PAKHI personal: Cyboard@123
+
+SUTCY280 ---   Cyboard@4321 - teaher
+
+
+vii -d  ---       SASCY4230  - Cyboard@123   --student
+
+
+sac@cyboardschool.com  -- Rssb@2026 -- Gaurangi@1909
+
+
+  suransh.kashyap@cyboardschool.com   
+--  Suransh@123Cybo
+
+
+TC--- 2026-27   ---Testing -8 DESCy1666
+
+HAPCY4305
+Haizam@123
+
+
+
+
+
+erp@gmail.com      -
+ Gaurangi@1909  -  UAT
+Gopalg@1909  - live
+
+
+xi-nm  --LASCY4018  -- Cyboard@123  
+         DHSCY3953  -----   Cyboard@1234
+
+
+
+roshika mehta  -   Spanish   ---  ROSCY4170  ---  Waheguru24@   ---  8960
+
+diksha Sarkar    -- japani    ---DISCY2580    ---   Cyboard@123 ---  5703
+
+SAARANG RAJITH   ---third language  --- SASCY4604  -- Cyboard@123   -- 9799 
+
+ROSCY4170  ,DISCY2580 , SASCY4604
+
+
+	Gabriel
+
+nurseryc@cyboardschool.com
+83662286476
+261945
+
+pakhi.gupta1@cyboardschool.com	82735522912	651443
+
+190,215,225,190,215
+
+nursery  ---   KISCY3546  --- Cyboard@123   (brown)
+
+iv  -a    --- ANSCY3561 ---- #Anjali11      ("themeName": "orange")
+
+vi --A ----  EKSCY3554  --    Cyboard@123  (dark-green)
+
+ix  -A  ----- JOSCY3563   -----   Piyush@1234    ("cyan")
+
+
+xiii     ---- ALSCY3555  ----- Alok@12345
+
+vii-d    ------ MOSCY4204  --- UAT
+
+Vii-A    ----   DHSCY3797  --  UAT
+
+1--   KISCY3372----endx558jp7
+
+5--- JOSCY3563 --- Piyush@1234 ,JASCY3720--- Cyboard@123
+5A---GASCY1676----   Cyboard@123
+6------- 
+
+8--   --- ANSCY3557  ---  Anj@123
+
+8--- ---  SASCY3482  ---  txpk1nua25
+
+6--A ----  EKSCY3554  --    Cyboard@123  ----
+6--A ----  VASCY3460  ----  Cyboard@123
+
+ parent (Test@123   --- Cyboard@123  )
+
+            z   ---   Cyboard@123
+	    KHSCY3549   ----  Cyboard@123
+            OCSCY3548    ---  OCSCY3548
+            RAPCY101   ---   Cyboard@123   
+
+	  SITCY212 ----  Simran@123
+
+coordinator ---   PACCY136  ----  Cyboard@123
+
+		DICCY150  -  Cyboard@123
+
+	        PRCCY149  --   Cyboard@123
+		VICCY123   -  Cyboard@123
+
+		
+                  MACCY133    ----   Edtech@1234       
+
+		VICCY124 --- Cyboard@123 --- viswatika@cyboardschool.com  (vi-a)
+
+                DHCCY118 ----- Cyboard@123   third language    (vi-a)
+
+
+                DHCCY118  ----   Cyboard@123    ---vi -a French   
+
+Teacher- 9 A----     POTCY125   ---  Edtech@1234      English (the fun they had)
+                     CHTCY294    ---- Cyboard@123      hindi
+
+pls check again entire assessment process
+
+
+
+hostname' => '10.1.0.8',   //UAT
+        'username' => 'root',
+        'password' => 'Mindz@007',
+        'database' => 'schoolerp_db',*/
+
+
+
+
+
+10.1.0.8
+cyboard
+Cyboard%54321
+
+
+rm -rf vendor/
+rm composer.lock
+composer install
+
+systemctl status socket_server.service
+systemctl status quiz_worker.service
+systemctl status notification-worker
+
+/var/www/student/html/schoolerp/
+application/modules/admin/views/content
+
+
+Vijayshree@cyboardschool.com
+Cyboard@#123
+
+i have AISency login- anupama@eazyerp.com
+
+and password is 1234567890
+
+
+
+
+
+https://cyboardstorageaccountuat.blob.core.windows.net/cyboarduat/public/assignment
+
+https://cyboardstorageaccountuat.blob.core.windows.net/cyboarduat/public/assignment
+https://cyboardstorageaccountuat.blob.core.windows.net/cyboarduat/public/assignmentstudentupload
+https://cyboardstorageaccountuat.blob.core.windows.net/cyboarduat/public/contentfiles
+https://cyboardstorageaccountuat.blob.core.windows.net/cyboarduat/public/coordinator
+https://cyboardstorageaccountuat.blob.core.windows.net/cyboarduat/public/classwork
+
+
+systemctl start quiz_worker.service
+systemctl start redis_subscriber.service
+systemctl start socket_server.service
+
+composer self-update --2
+
+composer require cboden/ratchet:^0.3
+composer require predis/predis:^1.1
+composer require ratchet/pawl:^0.3
+composer require clue/redis-react:^2.6
+
+rm composer.lock
+composer update -W
+
+
+462199
+
+
+
+http://10.1.0.7/phpmyadmin
+
+user: admin
+pwd: om/c/68ede023
+
+
+systemctl status quiz_worker.service
+systemctl status redis_subscriber.service
+systemctl status socket_server.service
+
+
+
+systemctl restart quiz_worker.service
+systemctl restart redis_subscriber.service
+systemctl restart socket_server.service
+
+
+
+
+SELECT * FROM tbl_timetable_new
+
+SELECT * FROM tbl_timetablemap_new
+
+
+UPDATE TABLE tbl_timetablemap_new SET ttm_endtime='23:00'
+
+UPDATE tbl_timetablemap_new
+SET ttm_endtime = '23:00'
+WHERE ttm_id = 179265;
+
+
+
+SELECT * FROM tbl_timetable
+
+
+cyboard logins---
+
+Admin—- 
+
+Username     	      pwd
+
+erp@gmail.com 	      LMS@#123	
+
+student
+
+
+composer require microsoft/azure-storage-blob
+
+
+DESCY2347  86afg1hfwk
+AASCY2346  
+PRSCY2345  wmcuxc6erw
+MUSCY2344  Yushan@123
+MDSCY2343  
+MUSCY2342  
+VASCY2341  Varnica@07
+MASCY2340  
+
+SYSCY3423   --   Cyboard@123  ---(3rd-c )  parent ---SYPCY141814183231 ---Cyboard@1234 
+
+Teacher
+
+SUTCY178   Edtech@1234   ---3rd B
+
+
+NETCY279   Edtech@1234  (neha goel)  (3rd- c)
+
+
+
+
+SELECT r_deviceid from tbl_registration WHERE r_username= 'SYSCY3423'
+
+UPDATE tbl_registration SET r_deviceid =' ' WHERE r_username= 'SYSCY3423'
+
+dzCRoKNdSoOT5L4nv665dB:APA91bGAkxs8SfQwJCuPyyYk-sAoLlqajFAYs8mBTh-4G03nx3LI7gwVovw5W0zZE0SsRr3TpTZyhrweiXgkefbeuHTOWjlC1YQ42Hkz_CBVKn9lMfKmKV0
+
+
+
+teacher—-   SUTCY178    password——   Edtech@1234
+
+DESCY1666
+Cyboard@123
+
+DUSCY1807
+Cyboard@123
+
+
+NETCY279 (neha goel)  (3rd- c)
+Edtech@1234
+
+`total_minute` INT NOT NULL
+
+Need to save Files on Azure after token Authentication
+ 
+Anu@123
+
+class ---Testing10
+
+
+IBSCY3414
+Cyboard@123
+
+DESCY1666
+Cyboard@123
+
+
+ANSCY3418
+Anu@123
+
+
+NESCY3423
+Anu@123
+
+AYSCY3416
+Anu@123
+
+
+Teacher
+
+PATCY138
+Abc@123
+
+
+ANTCY301
+AnuPama@123student login
+
+
+
+
+SuperADmin
+
+Erp@gmail.com
+Rajat1@
+
+
+Cyboard@123
+
+proc_timetable_new
+
+'hostname' => '192.168.0.29',   //UAT && Local
+	'username' => 'root',
+	'password' => 'at@1234',
+	'database' => 'cyboard',
+port :3307
+
+
+
+	'hostname' => '10.5.0.38',   //UAT && Local
+	'username' => 'root',
+	'password' => 'Mindz@007',
+	'database' => 'schoolerp_uat_db',
+
+
+
+
+
+
+
+SHSCY2336  
+JOSCY2335  -  Cyboard@123
+SRSCY2334  
+SHSCY2333  
+ADSCY2332  
+KASCY2331  
+ASSCY2330  
+ATSCY2329  
+EZSCY2328  
